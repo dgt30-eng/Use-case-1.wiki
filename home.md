@@ -10,7 +10,7 @@ following URL (base URL):
 
 ## Publication
 
-To ** publish ** information, a REST API is available:
+To **publish** information, a REST API is available:
 
 ###  Identificación en el servicio
 

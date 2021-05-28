@@ -2,12 +2,10 @@ The set of message attributes is described in the message
 
 ```json
 {
-	"message_ver" : "1.0",
 	"idcompany":"v16.example.com",
 	"token": "asdfasdfasdfasdf",
 	"actionid": "1",
-	"event_detection_type":1,
-	"detection_time": "2020-02-24 07:17:27",
+	"detection_time": "2020-02-24T07:17:27Z",
 	"lon": -3.5 ,
 	"lat": 40.5,
 	"device_event_type": 1,
@@ -16,8 +14,6 @@ The set of message attributes is described in the message
 	"heading": 100,
 	"station_type": 1,
 	"speed": 0,
-	"ambient_temperature": 25,
-	"lane_position": 1,
 	"use": 1
 }
 ```

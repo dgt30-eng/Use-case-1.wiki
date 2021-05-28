@@ -1,4 +1,4 @@
-#  Identification
+
 
 To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The operation that allows to obtain it is**/api/1.0/getToken** with the results:
 

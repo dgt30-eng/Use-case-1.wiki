@@ -4,7 +4,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getUses**
+- URL: {baseUrl}/api/masterTables/v1/**getUses**
 
 - Returns (id, description)
   
@@ -27,7 +27,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getStationTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getStationTypes**
 
 - Returns (id, description)
   
@@ -43,32 +43,12 @@ These endpoints return information about the types of data that can make up the 
   ]
 ```
 
-#### Lane types
-
-- Method: GET
-
-- URL: {baseUrl}/masterTables/v1/**getLanePositions**
-
-- Returns (id, description)
-  
-```json
-{
-  "info_code": "infoid_example",
-  "info_desc": "infodesc_example",
-  "data": [
-    {
-      "id": 1,
-      "description": "example"
-    }
-  ]
-}
-```
 
 #### Device event types
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getDeviceEventTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getDeviceEventTypes**
 
 - Returns (id, description)
 
@@ -89,7 +69,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getEventDetectionTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getEventDetectionTypes**
 
 - Returns (id, description)
   
@@ -110,7 +90,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getInfos**
+- URL: {baseUrl}/api/masterTables/v1/**getInfos**
 
 - Returns (id, description)
   

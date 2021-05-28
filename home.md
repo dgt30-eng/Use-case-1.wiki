@@ -1,5 +1,26 @@
-Thanks to use case 1 (V16 signals) DGT 3.0 has the ability to receive the positioning of the V16 devices that are active.
+This use case responds to the need to comply with what is regulated in Instruction 18 / V-132 of the DGT and in [RD 159/2021, of March 16, which regulates aid services on public roads ] (https://www.boe.es/boe/dias/2021/03/17/pdfs/BOE-A-2021-4194.pdf), in which the new V-16 signal devices , to send a message to the DGT3.0 platform. Therefore, the communication between the cloud of the manufacturer of these devices and the DGT3.0 platform is detailed.
 
-DGT has published an interface for manufacturers to provide the information to DGT 3.0.
+Likewise, companies that are interested in consuming this information may do so with the following [documentation] (https://gitlab.cmobility30.es/dgt3.0_esp/caso-de-uso-4/-/wikis/home).
 
-Likewise, companies that are interested in consuming this information may do so with the following [documentation](https://gitlab.cmobility30.es/dgt3.0_esp/caso-de-uso-4/-/wikis/home).
+
+All requests made to the API must be sent to the
+following URL (base URL):
+
+> https://dgt30v16input-dev.cmobility30.es
+
+## Publication
+
+To ** publish ** information, a REST API is available:
+
+- The general details to make a request:
+
+> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+
+
+- The details of the master tables and data that can compose the event:
+
+> [Tablas Maestras](publicacion/Tablas-Maestras)
+
+- Information regarding the event to be sent:
+
+> [Evento](publicacion/Evento)

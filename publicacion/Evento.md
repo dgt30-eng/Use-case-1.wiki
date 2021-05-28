@@ -1,0 +1,38 @@
+The set of message attributes is described in the message
+
+```json
+{
+	"message_ver" : "1.0",
+	"idcompany":"v16.example.com",
+	"token": "asdfasdfasdfasdf",
+	"actionid": "1",
+	"event_detection_type":1,
+	"detection_time": "2020-02-24 07:17:27",
+	"lon": -3.5 ,
+	"lat": 40.5,
+	"device_event_type": 1,
+	"device_event_type_value": 1,
+	"information_quality": 1,
+	"heading": 100,
+	"station_type": 1,
+	"speed": 0,
+	"ambient_temperature": 25,
+	"lane_position": 1,
+	"use": 1
+}
+```
+
+Atributo| Significado
+|--|--|
+idcompany | Common Name from client certificate
+actionid | Unique identifier of the event anonymizing the source device, from activation to deactivation
+token | Token generated for client platform during authentication
+detection_time|  Timestamp of the instant in which the event occurs, in format ISO  8601 YYYY-MM-DDTHH:MM:SSZ
+lon | Geographic longitude of the event in WGS84 coordinates
+Lat | Geographic latitude of the event in WGS84 coordinates
+device_event_type |Event type 1 – Vehicle stopped
+device_event_type_value | Event type value. 1 – activation; 2 – activated; 3 - deactivation
+information_quality|  HDOP value
+heading|  Vehicle orientation in degrees from North to East
+speed|  Speed, in our case 0, since the vehicle must be at rest
+use|  Use corresponding to the mode of transport

@@ -14,13 +14,13 @@ To **publish** information, a REST API is available:
 
 ###  Identificación en el servicio
 
-To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The identification operation is described in the [documentation](publicacion/identificacion)
+To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The identification operation is described in the [documentation](publicacion/identification)
 
 
 - The details of the master tables and data that can compose the event:
 
-> [Master Tables](publicacion/Tablas-Maestras)
+> [Master Tables](publicacion/Master-Tables)
 
 - Information regarding the event to be sent:
 
-> [Event](publicacion/Evento)
+> [Event](publicacion/Event)

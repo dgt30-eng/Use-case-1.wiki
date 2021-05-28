@@ -12,15 +12,15 @@ following URL (base URL):
 
 To ** publish ** information, a REST API is available:
 
-- The general details to make a request:
+###  Identificación en el servicio
 
-> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The identification operation is described in the [documentation](publicacion/identificacion)
 
 
 - The details of the master tables and data that can compose the event:
 
-> [Tablas Maestras](publicacion/Tablas-Maestras)
+> [Master Tables](publicacion/Tablas-Maestras)
 
 - Information regarding the event to be sent:
 
-> [Evento](publicacion/Evento)
+> [Event](publicacion/Evento)

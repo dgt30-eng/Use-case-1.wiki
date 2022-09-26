@@ -17,8 +17,7 @@ The set of message attributes is described in the message
 	"use": 1
 }
 ```
-
-Atributo| Significado
+Atribute| Desc
 |--|--|
 idcompany | Common Name from client certificate
 actionid | Unique identifier of the event anonymizing the source device, from activation to deactivation
@@ -32,3 +31,23 @@ information_quality|  HDOP value
 heading|  Vehicle orientation in degrees from North to East
 speed|  Speed, in our case 0, since the vehicle must be at rest
 use|  Use corresponding to the mode of transport
+
+## Get "idempresa"
+
+- Method: GET
+
+- URL: {baseUrl}/v1/**idcompany**
+
+- Body:
+
+```json
+{
+    "info_code": 0,
+    "info_desc": "",
+    "data": [
+        {
+            "idEmpresa": 38
+        }
+    ]
+}
+```

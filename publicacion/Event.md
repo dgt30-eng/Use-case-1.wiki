@@ -51,3 +51,17 @@ use|  Use corresponding to the mode of transport
     ]
 }
 ```
+
+#### Requisitos
+
+- In order to maintain the quality of the messages, the following requirements shall apply to the content of the messages
+
+- The order, quantity and frequency of the messages are set out below:
+  1. **Activation** type events, a single message
+  1. **Activated** type events, as many messages as the activity of the beacon lasts, with a frequency of 100 seconds between messages
+  1. **Deactivation** type events, a single message.
+
+- La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
+
+- Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC
+* 

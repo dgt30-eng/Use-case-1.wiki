@@ -64,4 +64,3 @@ use|  Use corresponding to the mode of transport
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
 - Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC
-* 

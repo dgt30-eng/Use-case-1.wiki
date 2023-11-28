@@ -61,6 +61,6 @@ use|  Use corresponding to the mode of transport
   1. **Activated** type events, as many messages as the activity of the beacon lasts, with a frequency of 100 seconds between messages
   1. **Deactivation** type events, a single message.
 
-- La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
+- The position provided by the GPS must not have an error greater than 5 metres.
 
-- Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC
+- A maximum of 30 seconds ahead of UTC time is required.

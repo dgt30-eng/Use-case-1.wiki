@@ -63,4 +63,4 @@ use|  Use corresponding to the mode of transport
 
 - The position provided by the GPS must not have an error greater than 5 metres.
 
-- A maximum of 30 seconds ahead of UTC time is required.
+- Events will be accepted with a maximum age of 15 seconds with respect to UTC time, and that is not a future data. In case of non-compliance, an HTTP Status: **400 Bad Request Error** code: 24 will be received in case of a future event. In case of a past event an HTTP Status: **400 Bad Request Error** code: 30 will be received.

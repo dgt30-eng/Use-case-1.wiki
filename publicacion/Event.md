@@ -19,7 +19,7 @@ The set of message attributes is described in the message
 ```
 Atribute| Desc
 |--|--|
-idcompany | Common Name from client certificate
+idcompany | Company identifier
 actionid | Unique identifier of the event anonymizing the source device, from activation to deactivation
 token | Token generated for client platform during authentication
 detection_time|  Timestamp of the instant in which the event occurs, in format ISO  8601 YYYY-MM-DDTHH:MM:SSZ

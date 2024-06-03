@@ -11,7 +11,7 @@ To **publish** information, a REST API is available:
 
 ###  Identificación en el servicio
 
-To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The identification operation is described in the [documentation](publicacion/identification)
+To carry out the API operations, it is necessary to obtain a session token that will expire randomly throughout the session. The identification operation is described in the [documentation](identification)
 
 
 - The details of the master tables and data that can compose the event:

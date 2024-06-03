@@ -16,11 +16,11 @@ To carry out the API operations, it is necessary to obtain a session token that 
 
 - The details of the master tables and data that can compose the event:
 
-> [Master Tables](publicacion/Master-Tables)
+> [Master Tables](Master-Tables)
 
 - Information regarding the event to be sent:
 
-> [Event](publicacion/Event)
+> [Event](Event)
 
 # FAQ's
 
@@ -28,7 +28,7 @@ To carry out the API operations, it is necessary to obtain a session token that 
 
 **Where can I get the company id for the connection?**
 
-[Obtain company id](publicacion/Event)
+[Obtain company id](Event)
 
 
 **Confirmation that the microservice that will receive the UDP datagrams from the beacons when the backup connection is used will implement an “acknowledgement” mechanism as described in the BOE.**

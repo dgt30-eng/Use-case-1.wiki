@@ -69,3 +69,42 @@ In this case it is 1 – Vehicle stopped. We wanted to keep this attribute for f
 **Clarify if the platform manufacturer should implement a message forwarding policy in case the DGT3.0 platform temporarily stops providing service.**
 
 A forwarding policy has not been contemplated as the platform itself has a message retention policy based on risk.
+
+## Guidance for A and B protocol tests
+
+### *Administrative phase*
+
+* Apply to soporte@cmobility30.es and obtain the manufacturer's connection certificate to the platform.
+* Request connectivity via APN from the Operator corresponding to the platform.
+* Apply to soporte@cmobility30.es a date for testing.
+
+### *Test phase*
+
+On the agreed test date the process will be as follows::
+
+Protocol A
+
+* The Telephone Operator will  
+    * Verify that there is connectivity from the beacon to be tested to the APN corresponding to the manufacturer.
+    * Will route messages from the beacon to the platform's network.
+* The manufacturer shall switch on the beacon by sending the messages described in the documentation. Messages of the 3 specified states shall be generated.
+* The platform shall check 
+  * That they arrive at the message ingest service of the back-up service.
+  * That the frame format corresponds to what is specified in the documentation. 
+  * That it is possible to send the received frame to the publishing service.
+  * That the generated messages are correctly received in the V16 protocol B receiving service.
+  * That the messages are correctly published.
+  * That the events are not older than 15 seconds.
+  * That the events do not have a future time.
+
+Protocol B
+
+* The Telephony Operator shall route the messages from the beacon to the manufacturer's network.
+* The manufacturer shall switch on the beacon by sending the messages described in the documentation. Messages of the 3 specified states shall be generated.
+* The platform shall check 
+  * That the generated messages are correctly received in the V16 protocol B receiving service. 
+  * That the messages are correctly published.
+  * That the events have a maximum age of 15 seconds.
+  * That the events do not have a future time.
+
+
